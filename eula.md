@@ -25,6 +25,8 @@ Marketplace, but this EULA is only between you and the Developer.
 - **"Subscription Period"**: the monthly or yearly period you paid for through JetBrains Marketplace, shown in your
   Confirmation.
 - **"Trial"**: the free evaluation period offered through JetBrains Marketplace (14 days unless stated otherwise).
+- **"CI Services"**: the third-party services BranchFuse works with: Atlassian Bitbucket Cloud, GitHub, GitLab, Azure
+  DevOps Services, CircleCI, Travis CI, and Jenkins or TeamCity servers.
 - **"You"**: the individual, or the company or organisation on whose behalf an individual accepts this EULA.
 
 ## 2. Licence
@@ -39,7 +41,7 @@ during the Trial or your Subscription Period, by no more Plugin Users at the sam
 - modify, translate, reverse engineer, decompile or disassemble BranchFuse, or create derivative works from it;
 - remove, disable or get around BranchFuse's licence checks or JetBrains Marketplace licensing;
 - remove or alter any copyright or other notices in BranchFuse;
-- use BranchFuse in breach of any applicable law, or of the terms of Atlassian or GitHub.
+- use BranchFuse in breach of any applicable law, or of the terms of any CI Service.
 
 2.3 **Duration.** Your licence lasts only for your Trial or Subscription Period. It's time-limited: there is no
 perpetual or fallback licence. When the Trial or Subscription Period ends without renewal, BranchFuse stops running
@@ -67,9 +69,9 @@ rights not expressly granted in this EULA are reserved.
 
 ## 5. Third-party services and your data
 
-5.1 BranchFuse works with Atlassian Bitbucket Cloud and GitHub using credentials you provide. Your use of those
-services is governed by Atlassian's and GitHub's own terms. You are responsible for the permissions of the tokens you
-use, and for the pipelines, workflows and deployments you start with BranchFuse.
+5.1 BranchFuse works with the CI Services using credentials you provide. Your use of each CI Service is governed by its
+own terms, or for a Jenkins or TeamCity server, by whoever runs it. You are responsible for the permissions of the
+tokens you use, and for the pipelines, workflows, builds and deployments you start with BranchFuse.
 
 5.2 BranchFuse has no Developer server and sends no data to the Developer. How BranchFuse handles your data is described
 in the BranchFuse privacy policy: <https://powerer99.github.io/branchfuse-legal/privacy>.
@@ -85,7 +87,7 @@ Subscription Period, and the current version is always at <https://powerer99.git
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, BRANCHFUSE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT
 WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, SATISFACTORY QUALITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE DEVELOPER DOES NOT WARRANT THAT BRANCHFUSE WILL MEET YOUR
-REQUIREMENTS, BE ACCURATE, OR OPERATE WITHOUT INTERRUPTION OR ERRORS, OR THAT BITBUCKET OR GITHUB WILL BE AVAILABLE.
+REQUIREMENTS, BE ACCURATE, OR OPERATE WITHOUT INTERRUPTION OR ERRORS, OR THAT ANY CI SERVICE WILL BE AVAILABLE.
 
 ## 8. Limitation of liability
 
