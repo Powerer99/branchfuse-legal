@@ -32,7 +32,7 @@ You need:
 
 ## Step 2: Start your free trial
 
-BranchFuse is a paid plugin with a **7-day free trial**, licensed through JetBrains Marketplace.
+BranchFuse is a paid plugin with a **14-day free trial**, licensed through JetBrains Marketplace.
 
 1. Open the **BranchFuse** tool window: click its icon in the right-hand tool window bar, or use
    **View | Tool Windows | BranchFuse**.

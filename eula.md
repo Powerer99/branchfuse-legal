@@ -5,7 +5,7 @@ permalink: /eula
 
 # BranchFuse End User Licence Agreement
 
-Last updated: 6 November 2026
+Last updated: 11 December 2026
 
 This End User Licence Agreement ("EULA") is a contract between you and **David Gorgi Ibrahim** ("Developer", "we",
 "us"), the developer and licensor of the BranchFuse plugin. Please read it before you install or use BranchFuse. By
@@ -24,7 +24,7 @@ Marketplace, but this EULA is only between you and the Developer.
 - **"Plugin Users"**: the people who may use BranchFuse under your subscription, as shown in your Confirmation.
 - **"Subscription Period"**: the monthly or yearly period you paid for through JetBrains Marketplace, shown in your
   Confirmation.
-- **"Trial"**: the free evaluation period offered through JetBrains Marketplace (7 days unless stated otherwise).
+- **"Trial"**: the free evaluation period offered through JetBrains Marketplace (14 days unless stated otherwise).
 - **"You"**: the individual, or the company or organisation on whose behalf an individual accepts this EULA.
 
 ## 2. Licence
